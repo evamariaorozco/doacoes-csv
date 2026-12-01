@@ -1,0 +1,5 @@
+id;itemId;voluntarioId;dataAvaliacao;resultadoTeste;estadoConservacao;parecer
+1;1;2;2026-11-30T20:58:02;Todas as teclas respondem;BOM;APROVADO
+2;2;2;2026-11-30T20:58:02;Cliques e sensor ok;NOVO;APROVADO
+3;3;2;2026-11-30T20:58:02;Imagem sem falhas;BOM;APROVADO
+4;4;2;2026-11-30T20:58:02;Não liga;INSERVIVEL;REPROVADO

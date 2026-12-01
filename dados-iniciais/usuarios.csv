@@ -1,0 +1,7 @@
+id;perfil;nome;email;telefone;senhaHash;ativo;documento;tipoPessoa;matricula;endereco;dataCadastro;situacaoCadastro;dataValidacao;motivoRejeicao;dataNascimento;razaoSocial;responsavel
+1;COORDENADOR;Marta Lima;marta.lima@ong.org;(21) 99999-0001;8c63a2fc2b14d8ae6f9d0bf2e2c4227ac2dc4bd84768e1259226b0c3d84f1c65;true;;;C-001;;;;;;;;
+2;VOLUNTARIO_TRIAGEM;Rafael Souza;rafael.souza@ong.org;(21) 99999-0002;2fa4e2d1af6b9524af2132dfd157aaea81c5dd2a21297bf1b669d9fd39fe7852;true;;;V-001;;;;;;;;
+3;DOADOR;Carlos Mendes;carlos.mendes@email.com;;b5e200b84bddb774939267e6ef9bb21a8becb0f8896336bd61d4bc1ea0ce2163;true;98765432100;FISICA;;;;;;;;;
+10;INSTITUICAO_PARCEIRA;Escola Comunitária Esperança;contato@escolaesperanca.org;(21) 3333-1000;2c2e0c20f949f08a0c6eb27248d838c8fb9f816c1a488025134bedf3d371e26e;true;11222333000181;JURIDICA;;Rua das Flores, 100 - Rio de Janeiro/RJ;2026-09-20;VALIDADO;2026-09-20T10:00;;;Associação Escola Comunitária Esperança;Helena Dias
+11;BENEFICIARIO;João Pereira;joao.pereira@email.com;(21) 98888-1100;8681d505cb1b0344d0c7aa3c0e655c7e3a5add0f0960c1d142070a64cacab031;true;12345678909;FISICA;;Rua A, 12 - Duque de Caxias/RJ;2026-10-01;VALIDADO;2026-10-01T09:00;;2004-05-10;;
+12;BENEFICIARIO;Ana Costa;ana.costa@email.com;(21) 98888-1200;e82827b00b2ca8620beb37f879778c082b292a52270390cff35b6fe3157f4e8b;true;13579246828;FISICA;;Rua B, 45 - Nova Iguaçu/RJ;2026-10-03;VALIDADO;2026-10-03T15:30;;2001-11-22;;

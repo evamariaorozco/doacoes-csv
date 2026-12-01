@@ -1,0 +1,5 @@
+id;protocoloDoacao;tipo;marca;descricao;quantidade;status
+1;DOA-0001;Teclado;Logitech;Teclado ABNT2 funcionando;1;CATALOGADO
+2;DOA-0001;Mouse;Multilaser;Dois mouses USB iguais;2;CATALOGADO
+3;DOA-0001;Monitor;LG;Monitor 21 polegadas;1;CATALOGADO
+4;DOA-0001;HD externo;Seagate;Não liga;1;DESCARTADO

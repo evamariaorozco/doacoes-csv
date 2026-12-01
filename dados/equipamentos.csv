@@ -1,6 +1,10 @@
-codigo;tipo;funcionalidade;marca;estadoConservacao;classificacaoUso;dataCatalogacao;status;categoriaId;solicitacaoNumero
-EQ-0001;Mouse;Entrada de dados;Dell;BOM;Estudo;2026-10-02;DISPONIVEL;1;
-EQ-0002;Notebook;Computação pessoal;Lenovo;REGULAR;Estudo;2026-10-05;DISPONIVEL;2;
-EQ-0003;Monitor;Exibição;Samsung;NOVO;Trabalho;2026-10-08;RESERVADO;3;SOL-0001
-EQ-0004;Headset;Áudio;JBL;BOM;Estudo;2026-10-12;ENTREGUE;1;SOL-0001
-EQ-0005;SSD 240GB;Armazenamento;Kingston;NOVO;"Uso geral; upgrade";2026-10-20;DISPONIVEL;4;
+codigo;tipo;funcionalidade;marca;estadoConservacao;classificacaoUso;dataCatalogacao;status;categoriaId;itemDoacaoId;catalogadoPorId;solicitacaoNumero
+EQ-0001;Mouse;Entrada de dados;Dell;BOM;Estudo;2026-10-02;ENTREGUE;1;;;SOL-0002
+EQ-0002;Notebook;Computação pessoal;Lenovo;REGULAR;Estudo;2026-10-05;ENTREGUE;2;;;SOL-0003
+EQ-0003;Monitor;Exibição;Samsung;NOVO;Trabalho;2026-10-08;ENTREGUE;3;;;SOL-0001
+EQ-0004;Headset;Áudio;JBL;BOM;Estudo;2026-10-12;ENTREGUE;1;;;SOL-0001
+EQ-0005;SSD 240GB;Armazenamento;Kingston;NOVO;"Uso geral; upgrade";2026-10-20;DISPONIVEL;4;;;
+EQ-0006;Teclado;Entrada de dados;Logitech;BOM;Estudo;2026-11-30;DISPONIVEL;1;1;2;
+EQ-0007;Mouse;Entrada de dados;Multilaser;NOVO;Estudo;2026-11-30;RESERVADO;1;2;2;SOL-0004
+EQ-0008;Mouse;Entrada de dados;Multilaser;NOVO;Estudo;2026-11-30;DISPONIVEL;1;2;2;
+EQ-0009;Monitor;Exibição;LG;BOM;Estudo;2026-11-30;RESERVADO;3;3;2;SOL-0005
