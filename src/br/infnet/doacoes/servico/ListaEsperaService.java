@@ -72,6 +72,11 @@ public class ListaEsperaService {
         base.salvar();
     }
 
+    /** Inscrições de um solicitante. */
+    public List<EntradaListaEspera> listarDoSolicitante(Long solicitanteId) {
+        return base.listaEspera.stream().filter(e -> e.getSolicitanteId().equals(solicitanteId)).toList();
+    }
+
     /** UC16 - A1: consulta da fila pelo coordenador. */
     public List<EntradaListaEspera> listarAguardando(Long categoriaId) {
         return base.listaEspera.stream()

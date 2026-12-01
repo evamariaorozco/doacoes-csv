@@ -27,7 +27,7 @@ public class Main {
     private static final Long MARTA = 1L, RAFAEL = 2L, CARLOS = 3L;
 
     public static void main(String[] args) throws IOException {
-        Path pasta = Path.of(Stream.of(args).filter(a -> !a.startsWith("--")).findFirst().orElse("dados"));
+        Path pasta = Path.of(Stream.of(args).filter(a -> !a.startsWith("--")).findFirst().orElse("dados-demo"));
         if (List.of(args).contains("--reiniciar") || !Files.exists(pasta.resolve("usuarios.csv"))) {
             reiniciar(Path.of("dados-iniciais"), pasta);
         }

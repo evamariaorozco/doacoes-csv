@@ -53,6 +53,16 @@ public class SolicitacaoService {
         return s;
     }
 
+    /** Solicitações de um solicitante (acompanhamento). */
+    public List<Solicitacao> listarPorSolicitante(Long solicitanteId) {
+        return base.solicitacoes.stream().filter(s -> s.getSolicitanteId().equals(solicitanteId)).toList();
+    }
+
+    /** UC09 - passo 1: solicitações com equipamentos esperando entrega. */
+    public List<Solicitacao> listarAprovadas() {
+        return base.solicitacoes.stream().filter(Solicitacao::isAprovada).toList();
+    }
+
     /** UC08 - passo 1. */
     public List<Solicitacao> listarPendentes() {
         return base.solicitacoes.stream().filter(s -> s.getStatus() == StatusSolicitacao.PENDENTE_APROVACAO).toList();

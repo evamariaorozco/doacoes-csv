@@ -30,6 +30,12 @@ public class NotificacaoService {
         return n;
     }
 
+    /** Avisos recebidos por um usuário, do mais recente para o mais antigo. */
+    public java.util.List<Notificacao> listarDoUsuario(Long usuarioId) {
+        return base.notificacoes.stream().filter(n -> n.getDestinatarioId().equals(usuarioId))
+                .sorted(java.util.Comparator.comparing(Notificacao::getId).reversed()).toList();
+    }
+
     /** UC07 - A1: reprocessa as notificações que falharam. */
     public int reenviarPendentes() {
         int enviadas = 0;

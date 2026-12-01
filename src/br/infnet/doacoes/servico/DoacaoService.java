@@ -11,6 +11,17 @@ public class DoacaoService {
 
     public DoacaoService(BaseDados base) { this.base = base; }
 
+    /** Doações de um doador, da mais recente para a mais antiga. */
+    public List<Doacao> listarPorDoador(Long doadorId) {
+        return base.doacoes.stream().filter(d -> d.getDoadorId().equals(doadorId))
+                .sorted(java.util.Comparator.comparing(Doacao::getDataRegistro).reversed()).toList();
+    }
+
+    /** Doações que ainda têm itens sem destino (fila de trabalho do voluntário). */
+    public List<Doacao> listarEmAberto() {
+        return base.doacoes.stream().filter(d -> d.getStatus() != StatusDoacao.TRIADA).toList();
+    }
+
     /**
      * @param voluntarioId preenchido quando o voluntário registra no balcão (A2); nulo quando o próprio doador registra.
      */
